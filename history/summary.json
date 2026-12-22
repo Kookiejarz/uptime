@@ -50,18 +50,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "lax-band-wagon-host-cn-2-gia",
     "status": "down",
-    "uptime": "99.95%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptime": "99.93%",
+    "uptimeDay": "92.46%",
+    "uptimeWeek": "98.92%",
+    "uptimeMonth": "99.75%",
+    "uptimeYear": "99.98%",
     "time": 42,
     "timeDay": 0,
     "timeWeek": 43,
     "timeMonth": 55,
     "timeYear": 43,
     "dailyMinutesDown": {
-      "2026-12-22": 0
+      "2026-12-22": 109
     }
   }
 ]
